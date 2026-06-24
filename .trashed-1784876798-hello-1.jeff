@@ -1,0 +1,45 @@
+@ ================================
+@  My First Jeff Program v2.0
+@  Written by Jeffrey Eniola
+@ ================================
+
+@ Variables
+give name = "Jeffrey"
+give age = 20
+
+show "Hello, " + name
+show "Age: " + age
+
+@ Math
+give radius = 7
+give area = PI * radius ^ 2
+show "Circle area: " + area
+
+@ Condition
+give score = 85
+check score >= 70 {
+    show "You passed!"
+} otherwise {
+    show "Study harder!"
+}
+
+@ Loop - count 1 to 5
+give i = 1
+keep doing i <= 5 {
+    show i
+    i = i + 1
+}
+
+@ Function
+task greet(person) {
+    sendback "Omo " + person + "! Welcome to Jeff Lang!"
+}
+
+show greet("Jeffrey")
+
+@ Function with math
+task circle_area(r) {
+    sendback PI * r ^ 2
+}
+
+show circle_area(10)
